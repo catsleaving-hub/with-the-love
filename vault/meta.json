@@ -1,0 +1,8 @@
+{
+  "version": 4,
+  "kdf": "PBKDF2",
+  "hash": "SHA-256",
+  "iterations": 200000,
+  "salt": "zZIwlZgdltp9mjSI4k38rA==",
+  "manifestFile": "manifest.enc"
+}
